@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/html" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Concept of worldbuilding</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <script type="module" src="story.js"></script>
+</head>
+<body>
+<main class="app-shell">
+    <section class="viewport">
+        <section class="stage-screen">
+
+            <section id="start"
+                     class="scene"
+                     data-hide-story-ui="true"
+                     data-music="pianosimpel">
+
+                <div class="baggrund">
+                    <img src="assets/art/baggrunde/start.png">
+                </div>
+
+                <section class="intro-screen">
+
+                    <h1 class="title">A Kings Journy</h1>
+
+
+                    <div class="play" data-step="choice">
+                        <button class="start" type="button" data-run="startGame">
+                            Start
+                        </button>
+                        <button class="home" type="button" data-run="goHome">
+                            Homepage
+                        </button>
+
+
+                    </div>
+                </section>
+                <div class="steps"></div>
+            </section>
+
+            <section id="intro-scene"
+                    class="scene"
+                    data-music="pianosimpel"
+            >
+                <img
+                        class="book"
+                        src="assets/art/items/bog.png"
+                        data-run="book"
+                >
+
+                <img
+                        class="scene-background"
+                        src="assets/art/baggrunde/bibliotek.png"
+                >
+
+                <div class="steps">
+                    <div data-step="say" data-speaker="You">
+                        Where am I?
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="You">
+                        Im in a library?
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="You">
+                        How did i get here..
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="You">
+                        I can't remember...
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="You">
+                        Arhh, my head hurts.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="You">
+                        I feel strange
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="You">
+                        Why do I feel like im on a quest?
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="You">
+                        What a strange book, why is it glowing like that?
+                    </div>
+                </div>
+            </section>
+
+            <section class="scene"
+                    id="library-scene"
+                    data-music="intropiano"
+            >
+                <img
+                        class="scene-background"
+                        src="assets/art/baggrunde/bibliotek.png"
+                >
+                <img
+                        class="character is-hidden"
+                        data-char="king"
+                        src="assets/character/kongeneutral.png"
+                >
+
+                <div class="steps">
+                    <div data-step="show" data-target='[data-char="king"]'></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        Welcome, Weaver. You are probably wondering why you are here.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="You">
+                       What is a Weaver?
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        A person with the ability to recreate the world through understanding, stories, and connections between things.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        Weaver, you must help me!
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="You">
+                        What has happened?
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        I will tell you.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        This world was once full of life, trade, and stories… but something has gone wrong.
+                        The cities have become empty, my people are gone, and everything is... confusing.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        I walked through The Red Capital, and there was not a soul in sight, not even a bird in the sky.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        I insist! You must help me!
+                        </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="You">
+                        How can I help?
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        You are the Weaver. You have the ability to recreate my world. I have an old map that you must take.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="You">
+                        How can I recreate your world?
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        When you learn about my world, you will become able to understand how to rebuild it.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        I am the king, therefore, I cannot do it myself.
+                        </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        In any case, the map can show the important places, and when you learn about worldbuilding, I am sure you will be able to use it along the way and afterward.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="You">
+                        I can certainly try to help you, but you must guide me along the way.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        I just want the world to be normal again.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        When you move your hand over the map, markers will appear for the three important places.
+                    </div>
+
+                    <div data-step="choice">
+                        <button type="button" data-next="map-scene">
+                            Look at the Map.
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="map-scene"
+                     class="scene"
+                     data-hide-story-ui="true"
+                     data-music="intropiano"
+            >
+
+                <div class="hover-zone zone1">
+                    <img
+                            class="item"
+                            data-item="x1"
+                            src="assets/art/items/x1.png"
+                            data-run="nosiBay"
+                    >
+                </div>
+
+                <div class="hover-zone zone2">
+                    <img
+                            class="item"
+                            data-item="x2"
+                            src="assets/art/items/x2.png"
+                            data-run="Capital"
+                    >
+                </div>
+
+                <div class="hover-zone zone3">
+                    <img
+                            class="item"
+                            data-item="x3"
+                            src="assets/art/items/x3.png"
+                            data-run="Barendland"
+                    >
+                </div>
+
+                    <img class="scene-background"
+                            src="assets/art/baggrunde/pergament.png">
+
+            </section>
+
+            <section id="capital"
+                     class="scene"
+                     data-music="intropiano"
+            >
+                <img
+                        class="character is-hidden"
+                        data-char="king"
+                        src="assets/character/kongeneutral.png"
+                >
+
+                <img
+                        class="scene-background"
+                        src="assets/art/baggrunde/by.png"
+                >
+
+                <div class="steps">
+                    <div data-step="show" data-target='[data-char="king"]'></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        Welcome to The Red Capital.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        This city is the largest, most magnificent, and most colorful city in the entire world!
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        Or... at least, it used to be.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        After the mysterious catastrophe, the city has become gray.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        The strangest thing here is that all the signs have been broken.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        Find signs so that we can determine which one is best suited to show that this is a marketplace.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        It is important that it is clear and understandable from a distance.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        My baker lives down here and has poor eyesight. I would like her to be able to find her stall.
+                    </div>
+
+                    <div data-step="choice">
+                        <button type="button" data-next="city">
+                            look around the markedplace.
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="city"
+                     class="scene"
+                     data-hide-story-ui="true"
+                     data-music="intropiano"
+            >
+                <img class="pil"
+                     src="assets/art/items/pil-by.png"
+                     data-run="Signstall">
+
+                <img
+                        class="scene-background"
+                        src="assets/art/baggrunde/by.png"
+                >
+
+            </section>
+
+            <section id="signstall"
+                     class="scene"
+                     data-music="intropiano"
+        >
+            <img
+                    class="character is-hidden"
+                    data-char="king"
+                    src="assets/character/kongeneutral.png"
+            >
+
+            <img class="sign1"
+                 src="assets/art/items/skilt1.png">
+
+            <img class="sign2"
+                 src="assets/art/items/skilt2.png">
+
+            <img class="sign3"
+                 src="assets/art/items/skilt3.png">
+
+            <img
+                    class="scene-background"
+                    src="assets/art/baggrunde/skiltebod.png"
+            >
+
+            <div class="steps">
+                <div data-step="show" data-target='[data-char="king"]'></div>
+                <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                    You have found a sign shop, that is absolutely perfect.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                    Good. Choose a sign.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="You">
+                    I have no idea which sign it should be.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                    You are the Weaver, you surely know about these things.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="You">
+                    You said something about me needing to know something about your world in order to... weave.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="king" data-color="#4F25F8">
+                    Ah! That is true.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="king" data-color="#4F25F8">
+                    When you need to figure out which sign fits best, you must pay attention.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="king" data-color="#4F25F8">
+                    You must consider how the sign communicates in the world you are in.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="king" data-color="#4F25F8">
+                    The clarity of the lettering.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="king" data-color="#4F25F8">
+                    Typography, color, and symbols.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="king" data-color="#4F25F8">
+                    All of this is important to pay attention to so that the user becomes immersed in the universe you are working in.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="king" data-color="#4F25F8">
+                    If you choose incorrectly, it can create confusion for my citizens, and everyone in the city will become confused.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="king" data-color="#4F25F8">
+                    Clear, understandable communication and readability is important when you are working with worldbuilding.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="king" data-color="#4F25F8">
+                    Otherwise, no one can understand what you are trying to communicate.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="king" data-color="#4F25F8">
+                    It ensures a clear and comprehensible experience and understanding of the content.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="king" data-color="#4F25F8">
+                    And that my citizens understand where they are.
+                </div>
+
+                <div data-step="wait-click"></div>
+                <div data-step="say" data-speaker="king" data-color="#4F25F8">
+                    Does it make sense?
+                </div>
+
+                <div data-step="choice">
+                    <button type="button" data-next="good">
+                        In worldbuilding, it is important to consider clarity and accessibility,
+                        elements must be understandable and fit the product’s universe in order to retain the user.
+                    </button>
+                    <button type="button" data-next="tryagain">
+                        An eye-catching sign attracts customers to the shop,
+                        therefore, aesthetics are more important than functionality.
+                    </button>
+                </div>
+            </div>
+        </section>
+
+            <section id="tryagain"
+                     class="scene"
+                     data-music="failpiano"
+            >
+                <img
+                        class="character is-hidden"
+                        data-char="king"
+                        src="assets/character/kongeneutral.png"
+                >
+
+                <img class="sign1"
+                     src="assets/art/items/skilt1.png">
+
+                <img class="sign2"
+                     src="assets/art/items/skilt2.png">
+
+                <img class="sign3"
+                     src="assets/art/items/skilt3.png">
+
+                <img
+                        class="scene-background"
+                        src="assets/art/baggrunde/skiltebod.png"
+                >
+
+                <div class="steps">
+                    <div data-step="show" data-target='[data-char="king"]'></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        Try again. Remember that worldbuilding is about shaping a concept that can communicate its points clearly.
+                    </div>
+
+                    <div data-step="choice">
+                        <button type="button" data-next="good">
+                            In worldbuilding, it is important to consider clarity and accessibility,
+                            elements must be understandable and fit the product’s universe in order to retain the user.
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="good"
+                     class="scene"
+                     data-music="pianosimpel"
+                     data-transition-sound="nice"
+            >
+                <img
+                        class="character is-hidden"
+                        data-char="king"
+                        src="assets/character/kongeneutral.png"
+                >
+
+                <img class="sign1"
+                     src="assets/art/items/skilt1.png">
+
+                <img class="sign2"
+                     src="assets/art/items/skilt2.png">
+
+                <img class="sign3"
+                     src="assets/art/items/skilt3.png">
+
+                <img
+                        class="scene-background"
+                        src="assets/art/baggrunde/skiltebod.png"
+                >
+
+                <div class="steps">
+                    <div data-step="show" data-target='[data-char="king"]'></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        Good. Now remember what you’ve learned and choose a sign.
+                    </div>
+
+                <div data-step="wait-click"></div>
+                    <div data-step="show" data-target='[data-char="king"]'></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        Move your hand over the sign to read what it says.
+                    </div>
+
+                    <div data-step="choice">
+                        <button type="button" data-next="choice">
+                            Look at the signs
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="choice"
+                     class="scene"
+                     data-hide-story-ui="true"
+                     data-music="intropiano"
+            >
+                <img
+                        class="character is-hidden"
+                        data-char="king"
+                        src="assets/character/kongeneutral.png"
+                >
+                <div class="hover-sign sign1read">
+                    <img class="item"
+                         src="assets/art/items/skilt1-op.png"
+                         data-run="Pretty">
+                </div>
+
+                <div class="hover-sign sign2read">
+                    <img class="item"
+                         src="assets/art/items/skilt2-op.png"
+                         data-run="Great">
+                </div>
+
+                <div class="hover-sign sign3read">
+                    <img class="item"
+                         src="assets/art/items/skilt3-op.png"
+                         data-run="Symbol">
+                </div>
+
+                <img class="sign1"
+                     src="assets/art/items/skilt1.png">
+
+                <img class="sign2"
+                     src="assets/art/items/skilt2.png">
+
+                <img class="sign3"
+                     src="assets/art/items/skilt3.png"
+                >
+
+                <img
+                        class="scene-background"
+                        src="assets/art/baggrunde/skiltebod.png"
+                >
+
+            </section>
+
+            <section id="pretty"
+                     class="scene"
+                     data-music="pianosimpel"
+                     data-transition-sound="nice"
+            >
+                <img
+                        class="character is-hidden"
+                        data-char="king"
+                        src="assets/character/kongeneutral.png"
+                >
+                <img
+                        class="scene-background"
+                        src="assets/art/baggrunde/by.png"
+                >
+
+                <div class="steps">
+                    <div data-step="show" data-target='[data-char="king"]'></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        Good try...
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        It is far too complicated to read from a distance.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        Pay attention to how all elements communicate.
+                        That is a major part of the concept of worldbuilding.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        A product’s narrative cannot be saved by attractive graphics alone.
+                    </div>
+
+                    <div data-step="choice">
+                        <button type="button" data-next="map-scene">
+                            Back to the map.
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="great"
+                     class="scene"
+                     data-music="pianosimpel"
+                     data-transition-sound="nice"
+            >
+                <img
+                        class="character is-hidden"
+                        data-char="king"
+                        src="assets/character/kongeneutral.png"
+                >
+                <img
+                        class="scene-background"
+                        src="assets/art/baggrunde/by.png"
+                >
+
+                <div class="steps">
+                    <div data-step="show" data-target='[data-char="king"]'></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        Beautifully done!
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        It is clear that you have put thought into choosing a sign that fits the setting.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        And it also succeeds in being clear and easy to understand.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        When my baker returns, she will certainly be able to find her stall. Thank you very much!
+                    </div>
+
+                    <div data-step="choice">
+                        <button type="button" data-next="map-scene">
+                            Back to the map.
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="symbol"
+                     class="scene"
+                     data-music="pianosimpel"
+                     data-transition-sound="nice"
+            >
+                <img
+                        class="character is-hidden"
+                        data-char="king"
+                        src="assets/character/kongeneutral.png"
+                >
+                <img
+                        class="scene-background"
+                        src="assets/art/baggrunde/by.png"
+                >
+
+                <div class="steps">
+                    <div data-step="show" data-target='[data-char="king"]'></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        What kind of symbol is that?
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        At the very least, it is not something that exists in our time.
+                    </div>
+
+                    <div data-step="wait-click"></div>
+                    <div data-step="say" data-speaker="King" data-color="#4F25F8">
+                        Worldbuilding is about the entire narrative behind the product.
+                        Symbols can be useful, but they need to be understandable in the context they exist in.
+                    </div>
+
+                    <div data-step="choice">
+                        <button type="button" data-next="map-scene">
+                            Back to the map.
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <details class="debug-panel">
+                <summary>Debug</summary>
+                <div class="debug-content">
+                    <h2>Live state</h2>
+                    <p class="debug-line">
+                        <strong>Current scene:</strong> <span id="debug-scene">none</span>
+                    </p>
+                    <pre id="state-output">{}</pre>
+                </div>
+            </details>
+
+            <section class="story-ui">
+                <section class="action-panel">
+                    <button class="primary-button is-hidden" id="continue-button" type="button">
+                        Continue
+                    </button>
+                    <div class="choice-list" id="choice-list"></div>
+                </section>
+                <section class="dialog-panel">
+                    <p class="speaker-label" id="speaker-name">
+                        Narrator
+                    </p>
+                    <p class="dialog-text" id="dialog-text">
+                        Wait.
+                    </p>
+                </section>
+            </section>
+        </section>
+    </section>
+</main>
+
+<audio id="intropiano" preload="auto" src="assets/lyd/Intro.mp3"></audio>
+<audio id="pianosimpel" preload="auto" src="assets/lyd/piano-simpel.mp4"></audio>
+<audio id="failpiano" preload="auto" src="assets/lyd/failpiano.mp4"></audio>
+<audio id="nice" preload="auto" src="assets/lyd/nice.mp4"></audio>
+
+
+</body>
+</html>
