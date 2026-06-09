@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Concept of Worldbuilding</title>
     <link rel="stylesheet" href="front.css">
+    <script src="frontjs.js"></script>
 </head>
 <body>
 
@@ -156,6 +157,7 @@
 
         </section>
 
+
         <section class="map-section">
 
             <h2>
@@ -170,18 +172,17 @@
 
                 <div class="location-card">
 
-                    <h3>Nosi Bay</h3>
+                    <h3 id="locationTitle">Where to go?</h3>
 
-                    <p>
-                        An area of trade and myths
-                        from the sea.
+                    <p id="locationText">
+                        Click on a dot to learn about different aspects of worldbuilding.
                     </p>
 
-                    <a href="example.html">
-                        Learn more →
-                    </a>
-
                 </div>
+
+                <div class="map-dot dot1" onclick="changeLocation('nosi')"></div>
+                <div class="map-dot dot2" onclick="changeLocation('capital')"></div>
+                <div class="map-dot dot3" onclick="changeLocation('barend')"></div>
 
                 <img src="assets/art/baggrunde/pergament.png" alt="Map">
 
@@ -189,7 +190,7 @@
 
         </section>
 
-        <section class="cta">
+        <footer class="cta">
 
             <h2>
                 Even in multimedia design, worldbuilding can be used as a tool.
@@ -199,7 +200,7 @@
                     Begin your journey
                 </button>
             </a>
-        </section>
+        </footer>
 
     </main>
 

@@ -1,7 +1,7 @@
 :root{
 
     --navy: #041421;
-    --gold:#c89b2b;
+    --gold: #c89b2b;
     --paper:#f2efea;
     --text:#222;
 }
@@ -338,7 +338,7 @@ main{
     left:-40px;
     top:40px;
     width:300px;
-    height: 210px;
+    height: 290px;
     background:#031a33;
     border:1px solid var(--gold);
     padding:30px;
@@ -347,14 +347,14 @@ main{
 
 .location-card h3{
 
-    font-size:35px;
+    font-size:25px;
     color:white;
 }
 
 .location-card p{
 
     color:white;
-    font-size:20px;
+    font-size:15px;
     margin:20px 0;
 }
 
@@ -453,4 +453,36 @@ main{
     text-decoration: none;
     color: black;
     margin-top: 2PX;
+}
+
+.map-dot{
+    position:absolute;
+    width:30px;
+    height:30px;
+    background-color: #63170c;
+    border-radius:50%;
+    cursor:pointer;
+    z-index:3;
+    border:2px solid #af270e;
+    transition:.2s;
+}
+
+.map-dot:hover{
+    transform:scale(1.6);
+    box-shadow: 0 0 15px 5px rgb(186, 99, 83);
+}
+
+.dot1{
+    top: 16%;
+    left: 37%;
+}
+
+.dot2{
+    top: 48%;
+    left: 47%;
+}
+
+.dot3{
+    top: 80%;
+    left: 45%;
 }

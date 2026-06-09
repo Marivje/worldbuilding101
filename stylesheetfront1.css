@@ -1,7 +1,7 @@
 :root{
 
     --navy: #041421;
-    --gold:#c89b2b;
+    --gold: #f6c047;
     --paper:#f2efea;
     --text:#222;
 }
@@ -179,7 +179,7 @@ main{
 
 .info{
 
-    background:var(--paper);
+    background:var(--navy);
 
     display:grid;
     grid-template-columns:1fr 1px 1fr;
@@ -187,26 +187,30 @@ main{
 
 .cta{
 
-    background:var(--paper);
+    background:var(--navy);
     text-align:center;
     padding:50px;
+    margin: 20px 0 0 0;
 }
 
 .cta h2{
 
     font-size:15px;
     font-weight:400;
+    color: var(--gold);
 }
 
 .cta button{
-    margin-top:30px;
-    background:var(--navy);
+    margin-top:40px;
+    width:420px;
+    height:60px;
+    border-radius: 10px;
+
+    background:transparent;
+    border:2px solid var(--gold);
     color:var(--gold);
-    border:none;
-    padding:20px 70px;
     font-size:20px;
     cursor:pointer;
-    border-radius:8px;
 }
 
 .topbar{
@@ -273,3 +277,39 @@ main{
     color: black;
     margin-top: 2PX;
 }
+
+.intro{
+    position: absolute;
+    left: 20px;
+    text-align: left;
+}
+.intro h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin: 10px;
+}
+
+.intro p {
+    max-width: 1050px;
+    line-height: 1.6;
+}
+
+.moodboards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 260px 0 0 0;
+}
+
+.board {
+    display: grid;
+    gap: 4px;
+    height: 300px;
+}
+
+.board img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
